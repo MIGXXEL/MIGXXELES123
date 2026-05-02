@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Racer 3D - Desert Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <h1>SUPER RACER 3D</h1>
+        <div id="menu-principal">
+            <div class="selector-carro">
+                <p>SELECCIONA TU CARRO</p>
+                <button class="color-btn" onclick="changeColor(0xff0000)" style="background: red;"></button>
+                <button class="color-btn" onclick="changeColor(0x0000ff)" style="background: blue;"></button>
+                <button class="color-btn" onclick="changeColor(0x00ff00)" style="background: green;"></button>
+                <button class="color-btn" onclick="changeColor(0xffffff)" style="background: white;"></button>
+            </div>
+            <br>
+            <button class="main-btn" onclick="startGame()">JUGAR</button>
+            <button class="main-btn" onclick="showSettings()">AJUSTES</button>
+        </div>
+    </div>
+
+    <!-- Carga de Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
